@@ -1,0 +1,1120 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Syntova Trainings - SEO Analyst Certification</title>
+    <style>
+      body {
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        background-color: #f4f7f6;
+        color: #333;
+        line-height: 1.6;
+        margin: 0;
+        padding: 20px;
+      }
+      .container {
+        max-width: 900px;
+        margin: 0 auto;
+        background: #fff;
+        padding: 40px;
+        border-radius: 8px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      }
+      .header {
+        text-align: center;
+        border-bottom: 2px solid #008080;
+        padding-bottom: 20px;
+        margin-bottom: 30px;
+      }
+      .logo {
+        max-width: 150px;
+        margin-bottom: 15px;
+      }
+      .exam-info {
+        display: flex;
+        justify-content: space-between;
+        background: #e9f5f5;
+        padding: 15px;
+        border-radius: 5px;
+        margin-bottom: 20px;
+        font-weight: bold;
+      }
+      .instructions {
+        background: #fff3cd;
+        border-left: 5px solid #ffecb5;
+        padding: 15px;
+        margin-bottom: 30px;
+      }
+      h2 {
+        color: #008080;
+        border-bottom: 1px solid #ddd;
+        padding-bottom: 5px;
+        margin-top: 40px;
+      }
+      .question {
+        margin-bottom: 20px;
+        padding: 10px;
+        background: #fafafa;
+        border-radius: 5px;
+      }
+      .question p {
+        font-weight: bold;
+        margin: 0 0 10px 0;
+      }
+      ol {
+        margin: 0;
+        padding-left: 20px;
+      }
+      li {
+        margin-bottom: 5px;
+      }
+
+      /* Camera Proctoring Styles */
+      #proctor-cam {
+        position: fixed;
+        bottom: 20px;
+        right: 20px;
+        width: 200px;
+        background: #000;
+        border: 3px solid #008080;
+        border-radius: 8px;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+        overflow: hidden;
+        z-index: 1000;
+      }
+      #webcam {
+        width: 100%;
+        height: auto;
+        display: block;
+        transform: scaleX(-1); /* Mirrors the camera visually */
+      }
+      .cam-label {
+        background: #008080;
+        color: #fff;
+        text-align: center;
+        font-size: 12px;
+        padding: 5px 0;
+        margin: 0;
+        font-weight: bold;
+      }
+
+      /* Submit Button */
+      .submit-btn {
+        display: block;
+        width: 100%;
+        padding: 15px;
+        background-color: #008080;
+        color: white;
+        border: none;
+        border-radius: 5px;
+        font-size: 18px;
+        cursor: pointer;
+        margin-top: 40px;
+      }
+      .submit-btn:hover {
+        background-color: #006666;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="proctor-cam">
+      <video id="webcam" autoplay playsinline></video>
+      <p class="cam-label">🔴 Live Proctoring Active</p>
+    </div>
+
+    <div class="container">
+      <div class="header">
+        <img src="Logo_Syntova.png" alt="Syntova Trainings Logo" class="logo" />
+        <h1>SEO Analyst Certification Examination</h1>
+      </div>
+
+      <div class="exam-info">
+        <div>
+          <p><strong>Candidate Name:</strong> Mayuresh Patil</p>
+          <p><strong>Company:</strong> Walstar Technologies</p>
+        </div>
+        <div style="text-align: right">
+          <p><strong>Total Marks:</strong> 100 Marks</p>
+          <p><strong>Total Questions:</strong> 100 MCQs</p>
+          <p><strong>Time:</strong> 90 Minutes</p>
+        </div>
+      </div>
+
+      <div class="instructions">
+        <strong>Instructions:</strong>
+        <ul style="margin-top: 5px; margin-bottom: 0">
+          <li>All questions carry 1 mark each.</li>
+          <li>Select the most appropriate answer.</li>
+          <li>No negative marking.</li>
+          <li>Do not use external resources.</li>
+        </ul>
+      </div>
+
+      <form
+        onsubmit="
+          event.preventDefault();
+          alert('Exam Submitted Successfully!');
+        "
+      >
+        <h2>Section A – HTML Basics (Q1–Q10)</h2>
+        <div class="question">
+          <p>1. What does HTML stand for?</p>
+          <ol type="A">
+            <li><input type="radio" name="q1" /> Hyper Text Markup Language</li>
+            <li><input type="radio" name="q1" /> High Text Machine Language</li>
+            <li><input type="radio" name="q1" /> Hyper Tool Multi Language</li>
+            <li><input type="radio" name="q1" /> Home Text Markup Language</li>
+          </ol>
+        </div>
+        <div class="question">
+          <p>2. Which HTML tag is the root element of a webpage?</p>
+          <ol type="A">
+            <li><input type="radio" name="q2" /> &lt;body&gt;</li>
+            <li><input type="radio" name="q2" /> &lt;head&gt;</li>
+            <li><input type="radio" name="q2" /> &lt;html&gt;</li>
+            <li><input type="radio" name="q2" /> &lt;title&gt;</li>
+          </ol>
+        </div>
+        <div class="question">
+          <p>3. Which section contains metadata?</p>
+          <ol type="A">
+            <li><input type="radio" name="q3" /> &lt;footer&gt;</li>
+            <li><input type="radio" name="q3" /> &lt;body&gt;</li>
+            <li><input type="radio" name="q3" /> &lt;head&gt;</li>
+            <li><input type="radio" name="q3" /> &lt;section&gt;</li>
+          </ol>
+        </div>
+        <div class="question">
+          <p>4. Which tag contains visible webpage content?</p>
+          <ol type="A">
+            <li><input type="radio" name="q4" /> &lt;head&gt;</li>
+            <li><input type="radio" name="q4" /> &lt;body&gt;</li>
+            <li><input type="radio" name="q4" /> &lt;meta&gt;</li>
+            <li><input type="radio" name="q4" /> &lt;title&gt;</li>
+          </ol>
+        </div>
+        <div class="question">
+          <p>5. Which declaration tells the browser the document uses HTML5?</p>
+          <ol type="A">
+            <li><input type="radio" name="q5" /> &lt;html5&gt;</li>
+            <li><input type="radio" name="q5" /> &lt;!DOCTYPE html&gt;</li>
+            <li><input type="radio" name="q5" /> &lt;doctype&gt;</li>
+            <li><input type="radio" name="q5" /> &lt;meta charset&gt;</li>
+          </ol>
+        </div>
+        <div class="question">
+          <p>
+            6. Which HTML section contains SEO elements like Title and Meta
+            Description?
+          </p>
+          <ol type="A">
+            <li><input type="radio" name="q6" /> &lt;header&gt;</li>
+            <li><input type="radio" name="q6" /> &lt;body&gt;</li>
+            <li><input type="radio" name="q6" /> &lt;head&gt;</li>
+            <li><input type="radio" name="q6" /> &lt;footer&gt;</li>
+          </ol>
+        </div>
+        <div class="question">
+          <p>7. Which tag is used for paragraphs?</p>
+          <ol type="A">
+            <li><input type="radio" name="q7" /> &lt;para&gt;</li>
+            <li><input type="radio" name="q7" /> &lt;text&gt;</li>
+            <li><input type="radio" name="q7" /> &lt;p&gt;</li>
+            <li><input type="radio" name="q7" /> &lt;article&gt;</li>
+          </ol>
+        </div>
+        <div class="question">
+          <p>8. Which tag creates a hyperlink?</p>
+          <ol type="A">
+            <li><input type="radio" name="q8" /> &lt;img&gt;</li>
+            <li><input type="radio" name="q8" /> &lt;a&gt;</li>
+            <li><input type="radio" name="q8" /> &lt;link&gt;</li>
+            <li><input type="radio" name="q8" /> &lt;href&gt;</li>
+          </ol>
+        </div>
+        <div class="question">
+          <p>9. Which tag displays the largest heading?</p>
+          <ol type="A">
+            <li><input type="radio" name="q9" /> &lt;h6&gt;</li>
+            <li><input type="radio" name="q9" /> &lt;h3&gt;</li>
+            <li><input type="radio" name="q9" /> &lt;h2&gt;</li>
+            <li><input type="radio" name="q9" /> &lt;h1&gt;</li>
+          </ol>
+        </div>
+        <div class="question">
+          <p>10. Which HTML tag displays images?</p>
+          <ol type="A">
+            <li><input type="radio" name="q10" /> &lt;picture&gt;</li>
+            <li><input type="radio" name="q10" /> &lt;img&gt;</li>
+            <li><input type="radio" name="q10" /> &lt;image&gt;</li>
+            <li><input type="radio" name="q10" /> &lt;photo&gt;</li>
+          </ol>
+        </div>
+
+        <h2>Section B – Title Tag & Meta Description (Q11–Q20)</h2>
+        <div class="question">
+          <p>11. Where is the Title Tag placed?</p>
+          <ol type="A">
+            <li><input type="radio" name="q11" /> Body</li>
+            <li><input type="radio" name="q11" /> Footer</li>
+            <li><input type="radio" name="q11" /> Head</li>
+            <li><input type="radio" name="q11" /> Header</li>
+          </ol>
+        </div>
+        <div class="question">
+          <p>12. Recommended title length is approximately</p>
+          <ol type="A">
+            <li><input type="radio" name="q12" /> 20–30 characters</li>
+            <li><input type="radio" name="q12" /> 50–60 characters</li>
+            <li><input type="radio" name="q12" /> 80–90 characters</li>
+            <li><input type="radio" name="q12" /> 100 characters</li>
+          </ol>
+        </div>
+        <div class="question">
+          <p>
+            13. Which element usually appears as the blue clickable link in
+            Google Search?
+          </p>
+          <ol type="A">
+            <li><input type="radio" name="q13" /> H1</li>
+            <li><input type="radio" name="q13" /> Meta Description</li>
+            <li><input type="radio" name="q13" /> Title Tag</li>
+            <li><input type="radio" name="q13" /> URL</li>
+          </ol>
+        </div>
+        <div class="question">
+          <p>14. Meta Description mainly helps improve</p>
+          <ol type="A">
+            <li><input type="radio" name="q14" /> Server Speed</li>
+            <li><input type="radio" name="q14" /> Click Through Rate</li>
+            <li><input type="radio" name="q14" /> Domain Age</li>
+            <li><input type="radio" name="q14" /> Page Rank</li>
+          </ol>
+        </div>
+        <div class="question">
+          <p>15. Recommended Meta Description length is</p>
+          <ol type="A">
+            <li><input type="radio" name="q15" /> 50 characters</li>
+            <li><input type="radio" name="q15" /> 90 characters</li>
+            <li><input type="radio" name="q15" /> 150–160 characters</li>
+            <li><input type="radio" name="q15" /> 300 characters</li>
+          </ol>
+        </div>
+        <div class="question">
+          <p>16. Which HTML tag creates a Meta Description?</p>
+          <ol type="A">
+            <li><input type="radio" name="q16" /> &lt;meta&gt;</li>
+            <li><input type="radio" name="q16" /> &lt;description&gt;</li>
+            <li><input type="radio" name="q16" /> &lt;seo&gt;</li>
+            <li><input type="radio" name="q16" /> &lt;summary&gt;</li>
+          </ol>
+        </div>
+        <div class="question">
+          <p>17. Which section contains the Meta Description?</p>
+          <ol type="A">
+            <li><input type="radio" name="q17" /> Body</li>
+            <li><input type="radio" name="q17" /> Head</li>
+            <li><input type="radio" name="q17" /> Footer</li>
+            <li><input type="radio" name="q17" /> Header</li>
+          </ol>
+        </div>
+        <div class="question">
+          <p>18. Which is considered keyword stuffing?</p>
+          <ol type="A">
+            <li><input type="radio" name="q18" /> Natural keyword usage</li>
+            <li><input type="radio" name="q18" /> Relevant keywords</li>
+            <li>
+              <input type="radio" name="q18" /> Repeating keywords excessively
+            </li>
+            <li><input type="radio" name="q18" /> Brand name inclusion</li>
+          </ol>
+        </div>
+        <div class="question">
+          <p>19. Every webpage should have</p>
+          <ol type="A">
+            <li><input type="radio" name="q19" /> Same title</li>
+            <li><input type="radio" name="q19" /> Duplicate title</li>
+            <li><input type="radio" name="q19" /> Unique title</li>
+            <li><input type="radio" name="q19" /> No title</li>
+          </ol>
+        </div>
+        <div class="question">
+          <p>20. Which is NOT a good practice for writing Title Tags?</p>
+          <ol type="A">
+            <li><input type="radio" name="q20" /> Using keywords</li>
+            <li><input type="radio" name="q20" /> Adding brand name</li>
+            <li><input type="radio" name="q20" /> Making titles unique</li>
+            <li>
+              <input type="radio" name="q20" /> Stuffing keywords repeatedly
+            </li>
+          </ol>
+        </div>
+
+        <h2>Section C – Heading Tags (Q21–Q30)</h2>
+        <div class="question">
+          <p>21. Which heading represents the main topic?</p>
+          <ol type="A">
+            <li><input type="radio" name="q21" /> H3</li>
+            <li><input type="radio" name="q21" /> H2</li>
+            <li><input type="radio" name="q21" /> H1</li>
+            <li><input type="radio" name="q21" /> H6</li>
+          </ol>
+        </div>
+        <div class="question">
+          <p>22. Ideally, how many H1 tags should a webpage contain?</p>
+          <ol type="A">
+            <li><input type="radio" name="q22" /> 10</li>
+            <li><input type="radio" name="q22" /> Unlimited</li>
+            <li><input type="radio" name="q22" /> One</li>
+            <li><input type="radio" name="q22" /> Zero</li>
+          </ol>
+        </div>
+        <div class="question">
+          <p>23. Which heading follows H1?</p>
+          <ol type="A">
+            <li><input type="radio" name="q23" /> H4</li>
+            <li><input type="radio" name="q23" /> H3</li>
+            <li><input type="radio" name="q23" /> H2</li>
+            <li><input type="radio" name="q23" /> H5</li>
+          </ol>
+        </div>
+        <div class="question">
+          <p>24. H3 is generally used under</p>
+          <ol type="A">
+            <li><input type="radio" name="q24" /> H1</li>
+            <li><input type="radio" name="q24" /> H2</li>
+            <li><input type="radio" name="q24" /> H5</li>
+            <li><input type="radio" name="q24" /> Footer</li>
+          </ol>
+        </div>
+        <div class="question">
+          <p>25. Heading tags help search engines understand</p>
+          <ol type="A">
+            <li><input type="radio" name="q25" /> Hosting</li>
+            <li><input type="radio" name="q25" /> Content Structure</li>
+            <li><input type="radio" name="q25" /> CSS</li>
+            <li><input type="radio" name="q25" /> JavaScript</li>
+          </ol>
+        </div>
+        <div class="question">
+          <p>26. Which heading is the smallest?</p>
+          <ol type="A">
+            <li><input type="radio" name="q26" /> H1</li>
+            <li><input type="radio" name="q26" /> H2</li>
+            <li><input type="radio" name="q26" /> H5</li>
+            <li><input type="radio" name="q26" /> H6</li>
+          </ol>
+        </div>
+        <div class="question">
+          <p>27. Which is NOT recommended?</p>
+          <ol type="A">
+            <li><input type="radio" name="q27" /> Logical heading hierarchy</li>
+            <li><input type="radio" name="q27" /> Multiple H1s for styling</li>
+            <li><input type="radio" name="q27" /> One H1</li>
+            <li><input type="radio" name="q27" /> H2 for sections</li>
+          </ol>
+        </div>
+        <div class="question">
+          <p>28. H1 should primarily contain</p>
+          <ol type="A">
+            <li><input type="radio" name="q28" /> Main page topic</li>
+            <li><input type="radio" name="q28" /> Footer content</li>
+            <li><input type="radio" name="q28" /> Copyright</li>
+            <li><input type="radio" name="q28" /> Ads</li>
+          </ol>
+        </div>
+        <div class="question">
+          <p>29. Heading tags improve</p>
+          <ol type="A">
+            <li><input type="radio" name="q29" /> Content organization</li>
+            <li><input type="radio" name="q29" /> Readability</li>
+            <li><input type="radio" name="q29" /> SEO</li>
+            <li><input type="radio" name="q29" /> All of the above</li>
+          </ol>
+        </div>
+        <div class="question">
+          <p>30. Which tag is best for the main page heading?</p>
+          <ol type="A">
+            <li><input type="radio" name="q30" /> H4</li>
+            <li><input type="radio" name="q30" /> H2</li>
+            <li><input type="radio" name="q30" /> H1</li>
+            <li><input type="radio" name="q30" /> H6</li>
+          </ol>
+        </div>
+
+        <h2>Section D – Anchor Tags & Internal Linking (Q31–Q40)</h2>
+        <div class="question">
+          <p>31. Which tag creates hyperlinks?</p>
+          <ol type="A">
+            <li><input type="radio" name="q31" /> &lt;link&gt;</li>
+            <li><input type="radio" name="q31" /> &lt;a&gt;</li>
+            <li><input type="radio" name="q31" /> &lt;url&gt;</li>
+            <li><input type="radio" name="q31" /> &lt;href&gt;</li>
+          </ol>
+        </div>
+        <div class="question">
+          <p>32. Which attribute specifies the destination of a hyperlink?</p>
+          <ol type="A">
+            <li><input type="radio" name="q32" /> target</li>
+            <li><input type="radio" name="q32" /> href</li>
+            <li><input type="radio" name="q32" /> rel</li>
+            <li><input type="radio" name="q32" /> src</li>
+          </ol>
+        </div>
+        <div class="question">
+          <p>33. What is Anchor Text?</p>
+          <ol type="A">
+            <li><input type="radio" name="q33" /> Image name</li>
+            <li><input type="radio" name="q33" /> Clickable text</li>
+            <li><input type="radio" name="q33" /> URL</li>
+            <li><input type="radio" name="q33" /> Heading</li>
+          </ol>
+        </div>
+        <div class="question">
+          <p>34. What is an Internal Link?</p>
+          <ol type="A">
+            <li><input type="radio" name="q34" /> Link to another website</li>
+            <li>
+              <input type="radio" name="q34" /> Link within the same website
+            </li>
+            <li><input type="radio" name="q34" /> Email link</li>
+            <li><input type="radio" name="q34" /> PDF link</li>
+          </ol>
+        </div>
+        <div class="question">
+          <p>35. Which attribute opens a link in a new tab?</p>
+          <ol type="A">
+            <li><input type="radio" name="q35" /> rel</li>
+            <li><input type="radio" name="q35" /> href</li>
+            <li><input type="radio" name="q35" /> target="_blank"</li>
+            <li><input type="radio" name="q35" /> src</li>
+          </ol>
+        </div>
+        <div class="question">
+          <p>
+            36. Which attribute is commonly used to prevent passing SEO value?
+          </p>
+          <ol type="A">
+            <li><input type="radio" name="q36" /> rel="nofollow"</li>
+            <li><input type="radio" name="q36" /> rel="next"</li>
+            <li><input type="radio" name="q36" /> rel="canonical"</li>
+            <li><input type="radio" name="q36" /> target</li>
+          </ol>
+        </div>
+        <div class="question">
+          <p>37. An Orphan Page is</p>
+          <ol type="A">
+            <li><input type="radio" name="q37" /> Homepage</li>
+            <li>
+              <input type="radio" name="q37" /> Page without internal links
+            </li>
+            <li><input type="radio" name="q37" /> Contact page</li>
+            <li><input type="radio" name="q37" /> Category page</li>
+          </ol>
+        </div>
+        <div class="question">
+          <p>38. Internal linking helps</p>
+          <ol type="A">
+            <li><input type="radio" name="q38" /> Crawling</li>
+            <li><input type="radio" name="q38" /> Navigation</li>
+            <li><input type="radio" name="q38" /> Link equity</li>
+            <li><input type="radio" name="q38" /> All of the above</li>
+          </ol>
+        </div>
+        <div class="question">
+          <p>39. Which anchor text is more SEO-friendly?</p>
+          <ol type="A">
+            <li><input type="radio" name="q39" /> Click Here</li>
+            <li><input type="radio" name="q39" /> Read More</li>
+            <li>
+              <input type="radio" name="q39" /> AWS Solution Architect Training
+            </li>
+            <li><input type="radio" name="q39" /> Link</li>
+          </ol>
+        </div>
+        <div class="question">
+          <p>40. Broken links mainly affect</p>
+          <ol type="A">
+            <li><input type="radio" name="q40" /> User Experience</li>
+            <li><input type="radio" name="q40" /> Crawling</li>
+            <li><input type="radio" name="q40" /> SEO</li>
+            <li><input type="radio" name="q40" /> All of the above</li>
+          </ol>
+        </div>
+
+        <h2>Section E – Image SEO (Q41–Q50)</h2>
+        <div class="question">
+          <p>41. Which attribute describes an image?</p>
+          <ol type="A">
+            <li><input type="radio" name="q41" /> src</li>
+            <li><input type="radio" name="q41" /> href</li>
+            <li><input type="radio" name="q41" /> alt</li>
+            <li><input type="radio" name="q41" /> target</li>
+          </ol>
+        </div>
+        <div class="question">
+          <p>42. ALT text is important for</p>
+          <ol type="A">
+            <li><input type="radio" name="q42" /> Accessibility</li>
+            <li><input type="radio" name="q42" /> Image SEO</li>
+            <li><input type="radio" name="q42" /> Search engines</li>
+            <li><input type="radio" name="q42" /> All of the above</li>
+          </ol>
+        </div>
+        <div class="question">
+          <p>43. Which image format is generally preferred for SEO?</p>
+          <ol type="A">
+            <li><input type="radio" name="q43" /> BMP</li>
+            <li><input type="radio" name="q43" /> TIFF</li>
+            <li><input type="radio" name="q43" /> WebP</li>
+            <li><input type="radio" name="q43" /> RAW</li>
+          </ol>
+        </div>
+        <div class="question">
+          <p>44. Which attribute enables lazy loading?</p>
+          <ol type="A">
+            <li><input type="radio" name="q44" /> loading="lazy"</li>
+            <li><input type="radio" name="q44" /> speed="fast"</li>
+            <li><input type="radio" name="q44" /> image="lazy"</li>
+            <li><input type="radio" name="q44" /> async</li>
+          </ol>
+        </div>
+        <div class="question">
+          <p>45. Which filename is SEO-friendly?</p>
+          <ol type="A">
+            <li><input type="radio" name="q45" /> IMG001.jpg</li>
+            <li><input type="radio" name="q45" /> photo.png</li>
+            <li><input type="radio" name="q45" /> aws-training-course.webp</li>
+            <li><input type="radio" name="q45" /> image123.jpg</li>
+          </ol>
+        </div>
+        <div class="question">
+          <p>46. Why should images be compressed?</p>
+          <ol type="A">
+            <li><input type="radio" name="q46" /> Improve speed</li>
+            <li><input type="radio" name="q46" /> Save bandwidth</li>
+            <li><input type="radio" name="q46" /> Improve Core Web Vitals</li>
+            <li><input type="radio" name="q46" /> All of the above</li>
+          </ol>
+        </div>
+        <div class="question">
+          <p>47. Missing ALT text mainly affects</p>
+          <ol type="A">
+            <li><input type="radio" name="q47" /> Accessibility</li>
+            <li><input type="radio" name="q47" /> Image search</li>
+            <li><input type="radio" name="q47" /> SEO</li>
+            <li><input type="radio" name="q47" /> All of the above</li>
+          </ol>
+        </div>
+        <div class="question">
+          <p>48. Width and Height attributes help reduce</p>
+          <ol type="A">
+            <li><input type="radio" name="q48" /> CLS</li>
+            <li><input type="radio" name="q48" /> LCP</li>
+            <li><input type="radio" name="q48" /> Robots</li>
+            <li><input type="radio" name="q48" /> Sitemap</li>
+          </ol>
+        </div>
+        <div class="question">
+          <p>49. Which tag is used to display an image?</p>
+          <ol type="A">
+            <li><input type="radio" name="q49" /> &lt;img&gt;</li>
+            <li><input type="radio" name="q49" /> &lt;image&gt;</li>
+            <li><input type="radio" name="q49" /> &lt;picturefile&gt;</li>
+            <li><input type="radio" name="q49" /> &lt;photo&gt;</li>
+          </ol>
+        </div>
+        <div class="question">
+          <p>50. Lazy loading primarily improves</p>
+          <ol type="A">
+            <li><input type="radio" name="q50" /> Performance</li>
+            <li><input type="radio" name="q50" /> Speed</li>
+            <li><input type="radio" name="q50" /> User experience</li>
+            <li><input type="radio" name="q50" /> All of the above</li>
+          </ol>
+        </div>
+
+        <h2>Section F – Technical SEO Meta Tags (Q51–Q60)</h2>
+        <div class="question">
+          <p>51. Which Meta Robots value allows indexing?</p>
+          <ol type="A">
+            <li><input type="radio" name="q51" /> noindex</li>
+            <li><input type="radio" name="q51" /> index</li>
+            <li><input type="radio" name="q51" /> nofollow</li>
+            <li><input type="radio" name="q51" /> none</li>
+          </ol>
+        </div>
+        <div class="question">
+          <p>52. Which Meta Robots value prevents indexing?</p>
+          <ol type="A">
+            <li><input type="radio" name="q52" /> index</li>
+            <li><input type="radio" name="q52" /> follow</li>
+            <li><input type="radio" name="q52" /> noindex</li>
+            <li><input type="radio" name="q52" /> canonical</li>
+          </ol>
+        </div>
+        <div class="question">
+          <p>53. Canonical tags help prevent</p>
+          <ol type="A">
+            <li><input type="radio" name="q53" /> Malware</li>
+            <li><input type="radio" name="q53" /> Duplicate Content</li>
+            <li><input type="radio" name="q53" /> Spam</li>
+            <li><input type="radio" name="q53" /> Redirects</li>
+          </ol>
+        </div>
+        <div class="question">
+          <p>54. Canonical tags are usually placed inside</p>
+          <ol type="A">
+            <li><input type="radio" name="q54" /> Body</li>
+            <li><input type="radio" name="q54" /> Footer</li>
+            <li><input type="radio" name="q54" /> Head</li>
+            <li><input type="radio" name="q54" /> Navigation</li>
+          </ol>
+        </div>
+        <div class="question">
+          <p>55. Which Robots Meta value allows link following?</p>
+          <ol type="A">
+            <li><input type="radio" name="q55" /> follow</li>
+            <li><input type="radio" name="q55" /> noindex</li>
+            <li><input type="radio" name="q55" /> block</li>
+            <li><input type="radio" name="q55" /> remove</li>
+          </ol>
+        </div>
+        <div class="question">
+          <p>56. Which file controls crawler access?</p>
+          <ol type="A">
+            <li><input type="radio" name="q56" /> robots.txt</li>
+            <li><input type="radio" name="q56" /> sitemap.xml</li>
+            <li><input type="radio" name="q56" /> index.html</li>
+            <li><input type="radio" name="q56" /> style.css</li>
+          </ol>
+        </div>
+        <div class="question">
+          <p>57. Which tag identifies the preferred version of a page?</p>
+          <ol type="A">
+            <li><input type="radio" name="q57" /> Meta Description</li>
+            <li><input type="radio" name="q57" /> Canonical</li>
+            <li><input type="radio" name="q57" /> H1</li>
+            <li><input type="radio" name="q57" /> Robots</li>
+          </ol>
+        </div>
+        <div class="question">
+          <p>58. What should a homepage generally use?</p>
+          <ol type="A">
+            <li><input type="radio" name="q58" /> noindex</li>
+            <li><input type="radio" name="q58" /> index, follow</li>
+            <li><input type="radio" name="q58" /> nofollow</li>
+            <li><input type="radio" name="q58" /> none</li>
+          </ol>
+        </div>
+        <div class="question">
+          <p>59. Which file is located at domain.com/robots.txt?</p>
+          <ol type="A">
+            <li><input type="radio" name="q59" /> HTML file</li>
+            <li><input type="radio" name="q59" /> CSS file</li>
+            <li><input type="radio" name="q59" /> Robots file</li>
+            <li><input type="radio" name="q59" /> XML file</li>
+          </ol>
+        </div>
+        <div class="question">
+          <p>60. Self-referencing canonical points to</p>
+          <ol type="A">
+            <li><input type="radio" name="q60" /> Another website</li>
+            <li><input type="radio" name="q60" /> Same page URL</li>
+            <li><input type="radio" name="q60" /> Homepage</li>
+            <li><input type="radio" name="q60" /> Sitemap</li>
+          </ol>
+        </div>
+
+        <h2>Section G – XML Sitemap & Robots.txt (Q61–Q70)</h2>
+        <div class="question">
+          <p>61. What is the default XML Sitemap filename?</p>
+          <ol type="A">
+            <li><input type="radio" name="q61" /> sitemap.xml</li>
+            <li><input type="radio" name="q61" /> sitemap.html</li>
+            <li><input type="radio" name="q61" /> robots.xml</li>
+            <li><input type="radio" name="q61" /> index.xml</li>
+          </ol>
+        </div>
+        <div class="question">
+          <p>62. XML Sitemap helps search engines</p>
+          <ol type="A">
+            <li><input type="radio" name="q62" /> Crawl pages</li>
+            <li><input type="radio" name="q62" /> Discover pages</li>
+            <li><input type="radio" name="q62" /> Index pages</li>
+            <li><input type="radio" name="q62" /> All of the above</li>
+          </ol>
+        </div>
+        <div class="question">
+          <p>63. Which pages should NOT be included in XML Sitemap?</p>
+          <ol type="A">
+            <li><input type="radio" name="q63" /> Homepage</li>
+            <li><input type="radio" name="q63" /> Course Pages</li>
+            <li><input type="radio" name="q63" /> Login Pages</li>
+            <li><input type="radio" name="q63" /> Blog Posts</li>
+          </ol>
+        </div>
+        <div class="question">
+          <p>64. Which tag contains the webpage URL inside Sitemap?</p>
+          <ol type="A">
+            <li><input type="radio" name="q64" /> &lt;url&gt;</li>
+            <li><input type="radio" name="q64" /> &lt;loc&gt;</li>
+            <li><input type="radio" name="q64" /> &lt;site&gt;</li>
+            <li><input type="radio" name="q64" /> &lt;page&gt;</li>
+          </ol>
+        </div>
+        <div class="question">
+          <p>65. Which tag indicates last modified date?</p>
+          <ol type="A">
+            <li><input type="radio" name="q65" /> &lt;date&gt;</li>
+            <li><input type="radio" name="q65" /> &lt;lastmod&gt;</li>
+            <li><input type="radio" name="q65" /> &lt;updated&gt;</li>
+            <li><input type="radio" name="q65" /> &lt;modified&gt;</li>
+          </ol>
+        </div>
+        <div class="question">
+          <p>66. Robots.txt is mainly used to control</p>
+          <ol type="A">
+            <li><input type="radio" name="q66" /> CSS</li>
+            <li><input type="radio" name="q66" /> Crawling</li>
+            <li><input type="radio" name="q66" /> JavaScript</li>
+            <li><input type="radio" name="q66" /> Database</li>
+          </ol>
+        </div>
+        <div class="question">
+          <p>67. Which directive blocks all crawling?</p>
+          <ol type="A">
+            <li><input type="radio" name="q67" /> Allow: /</li>
+            <li><input type="radio" name="q67" /> Disallow: /</li>
+            <li><input type="radio" name="q67" /> Index: /</li>
+            <li><input type="radio" name="q67" /> Follow: /</li>
+          </ol>
+        </div>
+        <div class="question">
+          <p>68. Where is Sitemap usually referenced?</p>
+          <ol type="A">
+            <li><input type="radio" name="q68" /> CSS</li>
+            <li><input type="radio" name="q68" /> JavaScript</li>
+            <li><input type="radio" name="q68" /> robots.txt</li>
+            <li><input type="radio" name="q68" /> Footer</li>
+          </ol>
+        </div>
+        <div class="question">
+          <p>69. Which tool is commonly used to submit a Sitemap?</p>
+          <ol type="A">
+            <li><input type="radio" name="q69" /> Google Search Console</li>
+            <li><input type="radio" name="q69" /> Photoshop</li>
+            <li><input type="radio" name="q69" /> Excel</li>
+            <li><input type="radio" name="q69" /> Word</li>
+          </ol>
+        </div>
+        <div class="question">
+          <p>70. XML Sitemap should include</p>
+          <ol type="A">
+            <li><input type="radio" name="q70" /> Important Indexable Pages</li>
+            <li><input type="radio" name="q70" /> Login Pages</li>
+            <li><input type="radio" name="q70" /> Admin Pages</li>
+            <li><input type="radio" name="q70" /> Duplicate Pages</li>
+          </ol>
+        </div>
+
+        <h2>Section H – URL Structure & Schema Markup (Q71–Q90)</h2>
+        <div class="question">
+          <p>71. Which URL is more SEO-friendly?</p>
+          <input
+            type="text"
+            style="width: 100%; padding: 8px"
+            placeholder="Type your answer here"
+          />
+        </div>
+        <div class="question">
+          <p>72. What separator is recommended in URLs?</p>
+          <input
+            type="text"
+            style="width: 100%; padding: 8px"
+            placeholder="Type your answer here"
+          />
+        </div>
+        <div class="question">
+          <p>73. Which protocol is preferred for SEO?</p>
+          <input
+            type="text"
+            style="width: 100%; padding: 8px"
+            placeholder="Type your answer here"
+          />
+        </div>
+        <div class="question">
+          <p>74. What does a 301 Redirect indicate?</p>
+          <input
+            type="text"
+            style="width: 100%; padding: 8px"
+            placeholder="Type your answer here"
+          />
+        </div>
+        <div class="question">
+          <p>75. What does a 302 Redirect indicate?</p>
+          <input
+            type="text"
+            style="width: 100%; padding: 8px"
+            placeholder="Type your answer here"
+          />
+        </div>
+        <div class="question">
+          <p>76. Why are Canonical URLs important?</p>
+          <input
+            type="text"
+            style="width: 100%; padding: 8px"
+            placeholder="Type your answer here"
+          />
+        </div>
+        <div class="question">
+          <p>77. Which Schema type describes a company?</p>
+          <input
+            type="text"
+            style="width: 100%; padding: 8px"
+            placeholder="Type your answer here"
+          />
+        </div>
+        <div class="question">
+          <p>78. Which Schema type is ideal for a training institute course?</p>
+          <input
+            type="text"
+            style="width: 100%; padding: 8px"
+            placeholder="Type your answer here"
+          />
+        </div>
+        <div class="question">
+          <p>79. Which Schema type is used for Frequently Asked Questions?</p>
+          <input
+            type="text"
+            style="width: 100%; padding: 8px"
+            placeholder="Type your answer here"
+          />
+        </div>
+        <div class="question">
+          <p>80. Which Schema type displays website navigation?</p>
+          <input
+            type="text"
+            style="width: 100%; padding: 8px"
+            placeholder="Type your answer here"
+          />
+        </div>
+        <div class="question">
+          <p>81. Which Schema type is used for blogs?</p>
+          <input
+            type="text"
+            style="width: 100%; padding: 8px"
+            placeholder="Type your answer here"
+          />
+        </div>
+        <div class="question">
+          <p>82. Which Schema type is used for e-commerce products?</p>
+          <input
+            type="text"
+            style="width: 100%; padding: 8px"
+            placeholder="Type your answer here"
+          />
+        </div>
+        <div class="question">
+          <p>83. Which Schema type is used for ratings and reviews?</p>
+          <input
+            type="text"
+            style="width: 100%; padding: 8px"
+            placeholder="Type your answer here"
+          />
+        </div>
+        <div class="question">
+          <p>84. Which Schema format is recommended by Google?</p>
+          <input
+            type="text"
+            style="width: 100%; padding: 8px"
+            placeholder="Type your answer here"
+          />
+        </div>
+        <div class="question">
+          <p>85. Structured Data helps search engines understand</p>
+          <ol type="A">
+            <li><input type="radio" name="q85" /> Images</li>
+            <li><input type="radio" name="q85" /> Website content</li>
+            <li><input type="radio" name="q85" /> CSS</li>
+            <li><input type="radio" name="q85" /> Hosting</li>
+          </ol>
+        </div>
+        <div class="question">
+          <p>86. Rich Results improve</p>
+          <ol type="A">
+            <li><input type="radio" name="q86" /> CTR</li>
+            <li><input type="radio" name="q86" /> Visibility</li>
+            <li><input type="radio" name="q86" /> Search appearance</li>
+            <li><input type="radio" name="q86" /> All of the above</li>
+          </ol>
+        </div>
+        <div class="question">
+          <p>87. Schema validation can identify</p>
+          <ol type="A">
+            <li><input type="radio" name="q87" /> Syntax errors</li>
+            <li><input type="radio" name="q87" /> Missing properties</li>
+            <li><input type="radio" name="q87" /> Invalid structured data</li>
+            <li><input type="radio" name="q87" /> All of the above</li>
+          </ol>
+        </div>
+        <div class="question">
+          <p>88. Which Schema is useful for a local office?</p>
+          <ol type="A">
+            <li><input type="radio" name="q88" /> Product</li>
+            <li><input type="radio" name="q88" /> LocalBusiness</li>
+            <li><input type="radio" name="q88" /> Review</li>
+            <li><input type="radio" name="q88" /> Article</li>
+          </ol>
+        </div>
+        <div class="question">
+          <p>
+            89. Which Schema is recommended for Syntova Training's course pages?
+          </p>
+          <ol type="A">
+            <li><input type="radio" name="q89" /> Course</li>
+            <li><input type="radio" name="q89" /> Product</li>
+            <li><input type="radio" name="q89" /> Review</li>
+            <li><input type="radio" name="q89" /> Recipe</li>
+          </ol>
+        </div>
+        <div class="question">
+          <p>90. Breadcrumb Schema mainly helps with</p>
+          <ol type="A">
+            <li><input type="radio" name="q90" /> Website navigation</li>
+            <li><input type="radio" name="q90" /> Image optimization</li>
+            <li><input type="radio" name="q90" /> Robots</li>
+            <li><input type="radio" name="q90" /> Hosting</li>
+          </ol>
+        </div>
+
+        <h2>Section I – Core Web Vitals (Q91–Q100)</h2>
+        <div class="question">
+          <p>91. What does LCP measure?</p>
+          <input
+            type="text"
+            style="width: 100%; padding: 8px"
+            placeholder="Type your answer here"
+          />
+        </div>
+        <div class="question">
+          <p>92. What does INP measure?</p>
+          <input
+            type="text"
+            style="width: 100%; padding: 8px"
+            placeholder="Type your answer here"
+          />
+        </div>
+        <div class="question">
+          <p>93. What does CLS measure?</p>
+          <input
+            type="text"
+            style="width: 100%; padding: 8px"
+            placeholder="Type your answer here"
+          />
+        </div>
+        <div class="question">
+          <p>94. Recommended LCP score is</p>
+          <input
+            type="text"
+            style="width: 100%; padding: 8px"
+            placeholder="Type your answer here"
+          />
+        </div>
+        <div class="question">
+          <p>95. Recommended CLS score is</p>
+          <input
+            type="text"
+            style="width: 100%; padding: 8px"
+            placeholder="Type your answer here"
+          />
+        </div>
+        <div class="question">
+          <p>96. Which metric measures page loading speed?</p>
+          <input
+            type="text"
+            style="width: 100%; padding: 8px"
+            placeholder="Type your answer here"
+          />
+        </div>
+        <div class="question">
+          <p>97. Which metric measures visual stability?</p>
+          <input
+            type="text"
+            style="width: 100%; padding: 8px"
+            placeholder="Type your answer here"
+          />
+        </div>
+        <div class="question">
+          <p>98. Which metric measures interaction responsiveness?</p>
+          <input
+            type="text"
+            style="width: 100%; padding: 8px"
+            placeholder="Type your answer here"
+          />
+        </div>
+        <div class="question">
+          <p>
+            99. Which Google tool measures Core Web Vitals and page performance?
+          </p>
+          <input
+            type="text"
+            style="width: 100%; padding: 8px"
+            placeholder="Type your answer here"
+          />
+        </div>
+        <div class="question">
+          <p>
+            100. Which optimization technique improves both page speed and Core
+            Web Vitals?
+          </p>
+          <ol type="A">
+            <li><input type="radio" name="q100" /> Image Compression</li>
+            <li><input type="radio" name="q100" /> Lazy Loading</li>
+            <li>
+              <input type="radio" name="q100" /> Minifying CSS & JavaScript
+            </li>
+            <li><input type="radio" name="q100" /> All of the above</li>
+          </ol>
+        </div>
+
+        <button type="submit" class="submit-btn">Submit Exam</button>
+      </form>
+
+      <p
+        style="
+          text-align: center;
+          margin-top: 30px;
+          font-weight: bold;
+          color: #008080;
+        "
+      >
+        End of Question Paper<br />Best of Luck!
+      </p>
+      <p style="text-align: center; font-size: 14px; color: #666">
+        Exam Conducted By: Syntova Trainings
+      </p>
+    </div>
+
+    <script>
+      const videoElement = document.getElementById("webcam");
+
+      // Check if the browser supports media devices
+      if (navigator.mediaDevices && navigator.mediaDevices.getUserMedia) {
+        navigator.mediaDevices
+          .getUserMedia({ video: true })
+          .then(function (stream) {
+            // Link the camera stream to the video element
+            videoElement.srcObject = stream;
+          })
+          .catch(function (error) {
+            console.error("Camera access denied or unavailable: ", error);
+            alert("Please allow camera permissions to enable exam proctoring.");
+          });
+      } else {
+        alert("Your browser does not support webcam access.");
+      }
+    </script>
+  </body>
+</html>
